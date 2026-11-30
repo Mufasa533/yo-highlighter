@@ -1,0 +1,40 @@
+/* Сгенерировано: 5 цветов x 3 уровня яркости. Тон выбирается атрибутом data-yo-tone на <html>. */
+.yo-overlay span.yo-mark { color: transparent; }
+
+html ::highlight(yo-missing) { background-color: rgba(255, 213, 0, 0.28); text-decoration: underline wavy rgba(165, 138, 0, 0.75); }
+html .yo-overlay span.yo-mark { background-color: rgba(255, 213, 0, 0.28); text-decoration: underline wavy rgba(165, 138, 0, 0.75); }
+
+html[data-yo-tone="yellow-0"] ::highlight(yo-missing) { background-color: rgba(255, 213, 0, 0.1); text-decoration: underline wavy rgba(165, 138, 0, 0.4); }
+html[data-yo-tone="yellow-0"] .yo-overlay span.yo-mark { background-color: rgba(255, 213, 0, 0.1); text-decoration: underline wavy rgba(165, 138, 0, 0.4); }
+html[data-yo-tone="yellow-1"] ::highlight(yo-missing) { background-color: rgba(255, 213, 0, 0.28); text-decoration: underline wavy rgba(165, 138, 0, 0.75); }
+html[data-yo-tone="yellow-1"] .yo-overlay span.yo-mark { background-color: rgba(255, 213, 0, 0.28); text-decoration: underline wavy rgba(165, 138, 0, 0.75); }
+html[data-yo-tone="yellow-2"] ::highlight(yo-missing) { background-color: rgba(255, 213, 0, 0.5); text-decoration: underline wavy rgba(165, 138, 0, 1.0); }
+html[data-yo-tone="yellow-2"] .yo-overlay span.yo-mark { background-color: rgba(255, 213, 0, 0.5); text-decoration: underline wavy rgba(165, 138, 0, 1.0); }
+html[data-yo-tone="green-0"] ::highlight(yo-missing) { background-color: rgba(76, 217, 100, 0.1); text-decoration: underline wavy rgba(49, 141, 65, 0.4); }
+html[data-yo-tone="green-0"] .yo-overlay span.yo-mark { background-color: rgba(76, 217, 100, 0.1); text-decoration: underline wavy rgba(49, 141, 65, 0.4); }
+html[data-yo-tone="green-1"] ::highlight(yo-missing) { background-color: rgba(76, 217, 100, 0.28); text-decoration: underline wavy rgba(49, 141, 65, 0.75); }
+html[data-yo-tone="green-1"] .yo-overlay span.yo-mark { background-color: rgba(76, 217, 100, 0.28); text-decoration: underline wavy rgba(49, 141, 65, 0.75); }
+html[data-yo-tone="green-2"] ::highlight(yo-missing) { background-color: rgba(76, 217, 100, 0.5); text-decoration: underline wavy rgba(49, 141, 65, 1.0); }
+html[data-yo-tone="green-2"] .yo-overlay span.yo-mark { background-color: rgba(76, 217, 100, 0.5); text-decoration: underline wavy rgba(49, 141, 65, 1.0); }
+html[data-yo-tone="blue-0"] ::highlight(yo-missing) { background-color: rgba(64, 196, 255, 0.1); text-decoration: underline wavy rgba(41, 127, 165, 0.4); }
+html[data-yo-tone="blue-0"] .yo-overlay span.yo-mark { background-color: rgba(64, 196, 255, 0.1); text-decoration: underline wavy rgba(41, 127, 165, 0.4); }
+html[data-yo-tone="blue-1"] ::highlight(yo-missing) { background-color: rgba(64, 196, 255, 0.28); text-decoration: underline wavy rgba(41, 127, 165, 0.75); }
+html[data-yo-tone="blue-1"] .yo-overlay span.yo-mark { background-color: rgba(64, 196, 255, 0.28); text-decoration: underline wavy rgba(41, 127, 165, 0.75); }
+html[data-yo-tone="blue-2"] ::highlight(yo-missing) { background-color: rgba(64, 196, 255, 0.5); text-decoration: underline wavy rgba(41, 127, 165, 1.0); }
+html[data-yo-tone="blue-2"] .yo-overlay span.yo-mark { background-color: rgba(64, 196, 255, 0.5); text-decoration: underline wavy rgba(41, 127, 165, 1.0); }
+html[data-yo-tone="pink-0"] ::highlight(yo-missing) { background-color: rgba(255, 105, 180, 0.1); text-decoration: underline wavy rgba(165, 68, 117, 0.4); }
+html[data-yo-tone="pink-0"] .yo-overlay span.yo-mark { background-color: rgba(255, 105, 180, 0.1); text-decoration: underline wavy rgba(165, 68, 117, 0.4); }
+html[data-yo-tone="pink-1"] ::highlight(yo-missing) { background-color: rgba(255, 105, 180, 0.28); text-decoration: underline wavy rgba(165, 68, 117, 0.75); }
+html[data-yo-tone="pink-1"] .yo-overlay span.yo-mark { background-color: rgba(255, 105, 180, 0.28); text-decoration: underline wavy rgba(165, 68, 117, 0.75); }
+html[data-yo-tone="pink-2"] ::highlight(yo-missing) { background-color: rgba(255, 105, 180, 0.5); text-decoration: underline wavy rgba(165, 68, 117, 1.0); }
+html[data-yo-tone="pink-2"] .yo-overlay span.yo-mark { background-color: rgba(255, 105, 180, 0.5); text-decoration: underline wavy rgba(165, 68, 117, 1.0); }
+html[data-yo-tone="orange-0"] ::highlight(yo-missing) { background-color: rgba(255, 140, 0, 0.1); text-decoration: underline wavy rgba(165, 91, 0, 0.4); }
+html[data-yo-tone="orange-0"] .yo-overlay span.yo-mark { background-color: rgba(255, 140, 0, 0.1); text-decoration: underline wavy rgba(165, 91, 0, 0.4); }
+html[data-yo-tone="orange-1"] ::highlight(yo-missing) { background-color: rgba(255, 140, 0, 0.28); text-decoration: underline wavy rgba(165, 91, 0, 0.75); }
+html[data-yo-tone="orange-1"] .yo-overlay span.yo-mark { background-color: rgba(255, 140, 0, 0.28); text-decoration: underline wavy rgba(165, 91, 0, 0.75); }
+html[data-yo-tone="orange-2"] ::highlight(yo-missing) { background-color: rgba(255, 140, 0, 0.5); text-decoration: underline wavy rgba(165, 91, 0, 1.0); }
+html[data-yo-tone="orange-2"] .yo-overlay span.yo-mark { background-color: rgba(255, 140, 0, 0.5); text-decoration: underline wavy rgba(165, 91, 0, 1.0); }
+
+/* Правила для ссылок: красное подчёркивание (не зависит от выбранного цвета ё) */
+::highlight(yo-link) { background-color: transparent; text-decoration: underline solid #e5251d; text-decoration-thickness: 2px; }
+.yo-overlay span.yo-link-mark { color: transparent; text-decoration: underline solid #e5251d; text-decoration-thickness: 2px; }

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    body { margin: 0; padding: 12px 16px 14px; width: 300px; font: 14px system-ui, sans-serif; position: relative; }
+    label.master { padding: 6px 0 10px; font-weight: 600; font-size: 15px; border-bottom: 1px solid var(--border); margin-bottom: 4px; }
+    body.off #rest { opacity: .4; pointer-events: none; }
+    #ver { position: absolute; top: 6px; right: 10px; font-size: 10px; color: var(--muted); opacity: .8; }
+    .group { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+      color: var(--muted); margin: 14px 0 6px; }
+    .group:first-child { margin-top: 0; }
+    label.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; }
+    label.row + label.row { margin-top: 8px; }
+    .switch { position: relative; width: 40px; height: 22px; flex: none; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider { position: absolute; inset: 0; background: var(--off); border-radius: 22px; transition: .2s; }
+    .slider::before { content: ""; position: absolute; width: 18px; height: 18px; left: 2px; top: 2px;
+      background: var(--knob); border-radius: 50%; transition: .2s; }
+    .switch input:checked + .slider { background: var(--accent); }
+    .switch input:checked + .slider::before { transform: translateX(18px); }
+
+    .lbl { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    .hint { font-size: 11px; color: var(--muted); margin-top: 4px; }
+    #url { width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; color: var(--fg);
+      background: var(--input-bg); border: 1px solid var(--border); border-radius: 6px; }
+    #url:focus { outline: 2px solid var(--accent); border-color: transparent; }
+
+    .swatches { display: flex; gap: 10px; }
+    .swatches button { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--swatch-edge);
+      box-shadow: 0 0 0 1px var(--border); cursor: pointer; padding: 0; }
+    .swatches button.on { box-shadow: 0 0 0 2px var(--ring); }
+
+    .seg { display: flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; margin-top: 10px; }
+    .seg button { flex: 1; padding: 6px 0; border: 0; background: var(--input-bg); color: var(--fg);
+      font: inherit; cursor: pointer; }
+    .seg button + button { border-left: 1px solid var(--border); }
+    .seg button.on { background: var(--accent); color: var(--on-fg); font-weight: 600; }
+
+    #words { width: 100%; margin-top: 14px; padding: 8px; font: inherit; color: var(--fg);
+      background: var(--input-bg); border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
+    #words:hover { border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <span id="ver"></span>
+  <label class="row master">
+    <span id="powerText">Расширение включено</span>
+    <span class="switch"><input type="checkbox" data-key="power"><span class="slider"></span></span>
+  </label>
+
+  <div id="rest">
+  <div class="group">Буква ё</div>
+  <label class="row">
+    <span>Подсветка ё</span>
+    <span class="switch"><input type="checkbox" data-key="enabled"><span class="slider"></span></span>
+  </label>
+  <label class="row">
+    <span>Автозамена е → ё при вводе</span>
+    <span class="switch"><input type="checkbox" data-key="autofix"><span class="slider"></span></span>
+  </label>
+
+  <div class="group">Ссылки (красное подчёркивание)</div>
+  <label class="row">
+    <span>.com → .ru</span>
+    <span class="switch"><input type="checkbox" data-key="linkCom"><span class="slider"></span></span>
+  </label>
+  <label class="row">
+    <span>Убрать https://</span>
+    <span class="switch"><input type="checkbox" data-key="linkHttps"><span class="slider"></span></span>
+  </label>
+  <label class="row">
+    <span>Знак препинания после ссылки в конце абзаца</span>
+    <span class="switch"><input type="checkbox" data-key="linkDot"><span class="slider"></span></span>
+  </label>
+
+  <div class="group">Где работает</div>
+  <div class="lbl">В адресе сайта есть:</div>
+  <input id="url" type="text" placeholder="helpdesk" spellcheck="false" autocomplete="off">
+  <div class="hint">Несколько вариантов — через запятую. Пусто — на всех сайтах.</div>
+
+  <div class="group">Вид</div>
+  <div class="swatches" id="colors">
+    <button data-color="yellow" title="Жёлтый" style="background:#ffd500"></button>
+    <button data-color="green"  title="Зелёный" style="background:#4cd964"></button>
+    <button data-color="blue"   title="Голубой" style="background:#40c4ff"></button>
+    <button data-color="pink"   title="Розовый" style="background:#ff69b4"></button>
+    <button data-color="orange" title="Оранжевый" style="background:#ff8c00"></button>
+  </div>
+  <div class="seg" id="levels">
+    <button data-level="0">Низкая</button>
+    <button data-level="1">Средняя</button>
+    <button data-level="2">Высокая</button>
+  </div>
+  <label class="row" style="margin-top:12px">
+    <span>Тёмная тема</span>
+    <span class="switch"><input type="checkbox" id="dark"><span class="slider"></span></span>
+  </label>
+
+  <button id="words">Свои слова…</button>
+  </div>
+
+  <script src="theme.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

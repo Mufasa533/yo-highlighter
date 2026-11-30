@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Подсветка ё — свои слова</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    body { max-width: 640px; margin: 32px auto; padding: 0 16px; font: 15px/1.5 system-ui, sans-serif; }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    h2 { font-size: 16px; margin: 28px 0 4px; }
+    p, .info { color: var(--muted); margin: 4px 0 8px; }
+    textarea { width: 100%; box-sizing: border-box; min-height: 150px; padding: 8px; font: inherit;
+      color: var(--fg); background: var(--input-bg); border: 1px solid var(--border); border-radius: 6px; }
+    textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .info { font-size: 13px; min-height: 1.4em; }
+    #status { margin-top: 20px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <h1>Свои слова</h1>
+  <p>Пишите слова сразу с буквой «ё», по одному в строке или через пробел или запятую, например: ёлка, самолёт.
+     Каждую форму слова (падеж, число, время) нужно добавлять отдельно. Слова без «ё», с дефисом или латиницей не подходят.</p>
+
+  <h2>Подсвечивать и исправлять автоматически</h2>
+  <textarea id="safe" spellcheck="false" placeholder="ёлка&#10;самолёт"></textarea>
+  <div class="info" id="safeInfo"></div>
+
+  <h2>Только подсвечивать</h2>
+  <p>Для неоднозначных слов, где «е» тоже бывает верным (как «все» и «всё»): они подсвечиваются, но не заменяются.</p>
+  <textarea id="hint" spellcheck="false" placeholder="всё"></textarea>
+  <div class="info" id="hintInfo"></div>
+
+  <div id="status"></div>
+
+  <script src="theme.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
